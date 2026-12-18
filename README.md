@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/EdlaAbhishek/Leetcode/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/EdlaAbhishek/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/EdlaAbhishek/Leetcode/tree/master/0035-search-insert-position) |
+| [0047-permutations-ii](https://github.com/EdlaAbhishek/Leetcode/tree/master/0047-permutations-ii) |
 | [0053-maximum-subarray](https://github.com/EdlaAbhishek/Leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/EdlaAbhishek/Leetcode/tree/master/0066-plus-one) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/EdlaAbhishek/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/EdlaAbhishek/Leetcode/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/EdlaAbhishek/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/EdlaAbhishek/Leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/EdlaAbhishek/Leetcode/tree/master/0169-majority-element) |
@@ -402,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/EdlaAbhishek/Leetcode/tree/master/0022-generate-parentheses) |
+| [0047-permutations-ii](https://github.com/EdlaAbhishek/Leetcode/tree/master/0047-permutations-ii) |
 ## Greedy
 |  |
 | ------- |
